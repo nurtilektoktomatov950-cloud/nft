@@ -1,7 +1,8 @@
 {
   "name": "nft",
-  "main": "mplay4.js",
+  "main": "mplay5.js",
   "compatibility_date": "2025-01-01",
+  "vars": { "APP_LINK": "https://t.me/MPLAYINGBOT" },
   "d1_databases": [
     { "binding": "DB", "database_name": "randomizer", "database_id": "88125b8f-f21b-47bd-9471-f457a0958be6" }
   ]
